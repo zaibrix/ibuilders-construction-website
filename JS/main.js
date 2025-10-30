@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",()=>{let e=document.querySelectorAll(".fadeUp, .fade-up, .slideLeft, .slide-left, .slideRight, .slide-right");if(!e.length)return;let t=new IntersectionObserver(e=>{e.forEach(e=>{e.isIntersecting&&(e.target.classList.add("run"),t.unobserve(e.target))})},{threshold:.15,rootMargin:"0px 0px -60px 0px"});e.forEach(e=>t.observe(e))});
